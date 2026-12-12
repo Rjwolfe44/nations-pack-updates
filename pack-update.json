@@ -4154,10 +4154,10 @@
       "url": "https://edge.forgecdn.net/files/7760/267/mowziesmobs-1.21.1-1.8.2.jar"
     },
     {
-      "path": "mods/nationsclientfixes-1.0.1.jar",
-      "sha1": "98325e6de87375395d97cefc03651788f11b876a",
-      "size": 77687,
-      "url": "https://github.com/Rjwolfe44/ncf-data/releases/download/d-0.7.22/98325e6de87375395d97cefc03651788f11b876a.bin",
+      "path": "mods/nationsclientfixes-1.1.0.jar",
+      "sha1": "016338c7d3ebed9ce5f8819925e18caf225f66f9",
+      "size": 126668,
+      "url": "https://github.com/Rjwolfe44/ncf-data/releases/download/d-0.7.25/016338c7d3ebed9ce5f8819925e18caf225f66f9.bin",
       "kind": "mod",
       "enc": "aes-256-gcm"
     },
@@ -11351,7 +11351,8 @@
       "shaderpacks/ComplementaryReimagined_r5.10.zip": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
       "shaderpacks/ComplementaryUnbound_r5.10.zip": "7a9a6b667b89d6b442837c5c367cd6cc8356b400",
       "shaderpacks/MakeUp-UltraFast-9.6a.zip": "15a581d5aa92cad742c079dd768aae59e0cd379a",
-      "shaderpacks/photon_v1.4.zip": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
+      "shaderpacks/photon_v1.4.zip": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+      "mods/nationsclientfixes-1.0.1.jar": "98325e6de87375395d97cefc03651788f11b876a"
     }
   }
 }
