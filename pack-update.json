@@ -4154,10 +4154,10 @@
       "url": "https://edge.forgecdn.net/files/7760/267/mowziesmobs-1.21.1-1.8.2.jar"
     },
     {
-      "path": "mods/nationsclientfixes-1.2.0.jar",
-      "sha1": "bb5b4ebf039c7a0330761757fc452656481c1a02",
-      "size": 169594,
-      "url": "https://github.com/Rjwolfe44/ncf-data/releases/download/d-0.7.28/bb5b4ebf039c7a0330761757fc452656481c1a02.bin",
+      "path": "mods/nationsclientfixes-1.2.1.jar",
+      "sha1": "326f49d8701e3da1f62e48b4185faa017c5174be",
+      "size": 178913,
+      "url": "https://github.com/Rjwolfe44/ncf-data/releases/download/d-0.7.29/326f49d8701e3da1f62e48b4185faa017c5174be.bin",
       "kind": "mod",
       "enc": "aes-256-gcm"
     },
@@ -11354,7 +11354,8 @@
       "shaderpacks/photon_v1.4.zip": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
       "mods/nationsclientfixes-1.0.1.jar": "98325e6de87375395d97cefc03651788f11b876a",
       "mods/nationsclientfixes-1.1.0.jar": "016338c7d3ebed9ce5f8819925e18caf225f66f9",
-      "mods/nationsclientfixes-1.1.1.jar": "724c904474669b911a5a17947c02e714c51e324e"
+      "mods/nationsclientfixes-1.1.1.jar": "724c904474669b911a5a17947c02e714c51e324e",
+      "mods/nationsclientfixes-1.2.0.jar": "bb5b4ebf039c7a0330761757fc452656481c1a02"
     }
   }
 }
